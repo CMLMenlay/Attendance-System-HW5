@@ -1,0 +1,33 @@
+{
+  "name": "attendance-system",
+  "version": "1.0.0",
+  "description": "Minimal attendance REST API using Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:all": "jest --verbose",
+    "test:1": "jest tests/test-1-x-powered-by-header.test.js",
+    "test:2": "jest tests/test-2-get-attendance.test.js",
+    "test:3": "jest tests/test-3-check-in.test.js",
+    "test:4": "jest tests/test-4-check-out.test.js",
+    "test:5": "jest tests/test-5-invalid-api-key.test.js"
+  },
+  "keywords": [
+    "attendance",
+    "rest-api",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  }
+}
